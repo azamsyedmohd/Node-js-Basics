@@ -1,3 +1,5 @@
+require('./xyz')
+
 var name = "Namaste NodeJS" ;
 
 var a = 10;
@@ -8,5 +10,5 @@ console.log(a+b);
 
 // Both global and globalThis refers to the global object in NodeJs Environment.
 // global === globalThis 
-console.log(globalThis);
-console.log(global);
+// console.log(globalThis);
+// console.log(global);
