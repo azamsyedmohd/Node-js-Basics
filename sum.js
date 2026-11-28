@@ -1,4 +1,6 @@
-console.log('Sum Module Executed!');
+console.log('Sum Module Executed !');
+
+const str = 'Welcome in Sum Module';
 
 function calculateSum(a, b) {
     const summ = a + b;
@@ -9,4 +11,7 @@ function calculateSum(a, b) {
 const value = calculateSum(2, 4);
 console.log(value);
 
-module.exports = calculateSum;
+module.exports = {
+    str: str,
+    sum: calculateSum
+};
