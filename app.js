@@ -1,5 +1,5 @@
 const z = require('./xyz');
-const { str, sum } = require('./sum');
+const { sum,multiply } = require('./calculate');
 
 var name = "Namaste NodeJS";
 
@@ -9,5 +9,5 @@ var b = 20;
 console.log(name);
 console.log(a + b);
 
-console.log(str);
 sum(a, b);
+multiply(a,b);
